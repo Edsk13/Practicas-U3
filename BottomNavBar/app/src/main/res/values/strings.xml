@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">BottomNav</string>
+    <string name="home_screen">Home</string>
+    <string name="favorites_screen">Favorites</string>
+    <string name="notification_screen">Notifications</string>
+    <string name="settings_screen">Settings</string>
+    <string name="ubication_screen">Ubication</string>
+</resources>
